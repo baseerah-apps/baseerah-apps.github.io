@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تطبيق «نور»</title>
+<meta name="description" content="القرآن والأذكار ومواقيت الصلاة، ولا إعلانات فيه.">
+<meta property="og:title" content="تطبيق «نور»">
+<meta property="og:description" content="القرآن والأذكار ومواقيت الصلاة، ولا إعلانات فيه.">
+<meta property="og:type" content="website">
+<!--
+  صفحةُ «نور» الواحدة للمتجرين — ألوانُها من صفحة الخصوصيّة (policy_page.html). لا سكربتَ ولا تتبّعَ ولا خطَّ من خارجها.
+  يومَ تُنشر صفحةُ متجر: يُحذف سطرُ «قريباً» الخاصّ به، ويُرفع التعليقُ عن سطر الرابط تحته. ولا شيءَ يُبنى في التطبيق.
+-->
+<style>
+:root { --bg:#f6f8f6; --surface:#fff; --ink:#15241f; --muted:#4d5f58; --rule:#d6e0db; --accent:#1d6a51; --on:#fff;
+  --display:"Noto Kufi Arabic","IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;
+  --body:"IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#0e1613; --surface:#15201c; --ink:#e2ebe6; --muted:#a3b5ad; --rule:#2a3a34; --accent:#72c7a5; --on:#0e1613; color-scheme:dark; }
+}
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.9 var(--body); min-height:100vh; display:grid; place-items:center; padding:24px 16px; }
+main { width:100%; max-width:26rem; text-align:center; }
+h1 { font:700 2.6rem/1.4 var(--display); color:var(--accent); margin:0; }
+p { margin:.4em 0 0; }
+.stores { list-style:none; margin:28px 0 0; padding:0; display:grid; gap:12px; }
+.stores a, .stores .soon { display:block; border-radius:14px; padding:12px 18px; }
+.stores a { background:var(--accent); color:var(--on); text-decoration:none; font-weight:700; }
+.stores a:focus-visible { outline:3px solid var(--ink); outline-offset:3px; }
+.stores .soon { background:var(--surface); border:1px solid var(--rule); color:var(--muted); }
+footer { margin-top:32px; font-size:.9rem; }
+footer a { color:var(--accent); text-underline-offset:3px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>نور</h1>
+  <p>القرآن والأذكار ومواقيت الصلاة، ولا إعلانات فيه.</p>
+  <ul class="stores">
+    <li>
+      <span class="soon">لأندرويد: قريباً في متجر جوجل</span>
+      <!-- <a href="https://play.google.com/store/apps/details?id=com.baseerah.noor">لأندرويد: من متجر جوجل</a> -->
+    </li>
+    <li>
+      <span class="soon">للآيفون: قريباً في آب ستور</span>
+      <!-- <a href="https://apps.apple.com/app/id6840532288">للآيفون: من آب ستور</a> -->
+    </li>
+  </ul>
+  <footer><a href="noor-privacy.html">سياسة الخصوصيّة</a></footer>
+</main>
+</body>
+</html>
